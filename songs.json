@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-28",
+    "artist": "Fine Young Cannibals",
+    "title": "She Drives Me Crazy",
+    "release_year": 1988,
+    "de_peak": 2,
+    "uk_peak": 5,
+    "us_peak": 1,
+    "youtube_url": "https://www.youtube.com/results?search_query=Fine%20Young%20Cannibals%20She%20Drives%20Me%20Crazy",
+    "background": "„She Drives Me Crazy“ ist ein Song der britischen Band Fine Young Cannibals, der 1988 als erste Single aus ihrem zweiten und letzten Album „The Raw & the Cooked“ veröffentlicht wurde. Das Lied wurde vom Sänger der Gruppe, Roland Gift, zusammen mit dem Gitarristen David Steele geschrieben und von FYC gemeinsam mit David Z produziert.",
+    "fact_1": "Für das Lied wurden zwei verschiedene Musikvideos unter der Regie von Philippe Decouflé und Pedro Romhanyi produziert.",
+    "fact_2": "Die US-amerikanische Country-Künstlerin Dolly Parton veröffentlichte 2008 eine neu interpretierte Country-Coverversion des Songs auf ihrem Album „Backwoods Barbie“.",
+    "source_url": "https://en.wikipedia.org/wiki/She_Drives_Me_Crazy"
+  },
+  {
     "date": "2026-11-27",
     "artist": "Bananarama",
     "title": "Venus",
@@ -418,19 +432,5 @@
     "fact_1": "Mit mehr als 15 Millionen verkauften Exemplaren weltweit ist der Titel der erfolgreichste Song von Bryan Adams und gehört zu den meistverkauften Singles aller Zeiten.",
     "fact_2": "Das Lied wurde weltweit von hunderten verschiedenen Sängern und Künstlern gecovert.",
     "source_url": "https://en.wikipedia.org/wiki/(Everything_I_Do)_I_Do_It_for_You"
-  },
-  {
-    "date": "2026-10-25",
-    "artist": "Belinda Carlisle",
-    "title": "Heaven Is a Place on Earth",
-    "release_year": 1987,
-    "de_peak": 3,
-    "uk_peak": 1,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Belinda%20Carlisle%20Heaven%20Is%20a%20Place%20on%20Earth",
-    "background": "\"Heaven Is a Place on Earth\" ist ein Lied der US-amerikanischen Sängerin Belinda Carlisle, das von Rick Nowels und Ellen Shipley geschrieben wurde. Es erschien im September 1987 als erste Single ihres zweiten Studioalbums \"Heaven on Earth\" und gilt als ihr Markenzeichen.",
-    "fact_1": "Der Song wurde 1988 für den Grammy Award für die beste weibliche Pop-Gesangsdarbietung nominiert, unterlag jedoch Whitney Houstons \"I Wanna Dance with Somebody (Who Loves Me)\".",
-    "fact_2": "Dave Fawbert zeichnete das Lied 2017 im Magazin ShortList für einen der besten Tonartwechsel der Musikgeschichte aus.",
-    "source_url": "https://en.wikipedia.org/wiki/Heaven_Is_a_Place_on_Earth"
   }
 ]
