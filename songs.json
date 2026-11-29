@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-29",
+    "artist": "The Cars",
+    "title": "Drive",
+    "release_year": 1984,
+    "de_peak": 4,
+    "uk_peak": 3,
+    "us_peak": 3,
+    "youtube_url": "https://www.youtube.com/results?search_query=The%20Cars%20Drive",
+    "background": "„Drive“ ist ein Song der US-amerikanischen Rockband The Cars aus dem Jahr 1984, der als dritte Single ihres fünften Studioalbums „Heartbeat City“ veröffentlicht wurde. Das von Ric Ocasek geschriebene Stück wurde vom Bassisten Benjamin Orr gesungen und zusammen mit Robert John „Mutt“ Lange produziert. Es entwickelte sich in zahlreichen Ländern zum erfolgreichsten Hit der Band.",
+    "fact_1": "Der Song ist eng mit dem Live-Aid-Konzert von 1985 verbunden, wo er als Untermalung für einen Video-Zusammenschnitt über die damalige Hungersnot in Äthiopien gezeigt wurde.",
+    "fact_2": "Die Einnahmen aus der erneuten Veröffentlichung nach dem Live-Aid-Konzert brachten fast 160.000 Pfund für den Band Aid Trust ein.",
+    "source_url": "https://en.wikipedia.org/wiki/Drive_(The_Cars_song)"
+  },
+  {
     "date": "2026-11-28",
     "artist": "Fine Young Cannibals",
     "title": "She Drives Me Crazy",
@@ -418,19 +432,5 @@
     "fact_1": "Die Szene, in der die beiden Charaktere den Song gemeinsam auf der Bühne singen, wurde vor einem echten Live-Publikum im Greek Theater in Los Angeles gedreht.",
     "fact_2": "Der Titel gewann zahlreiche große Preise, darunter den Oscar für den besten Filmsong, einen Golden Globe, einen BAFTA Award sowie zwei Grammy Awards.",
     "source_url": "https://en.wikipedia.org/wiki/Shallow_(Lady_Gaga_and_Bradley_Cooper_song)"
-  },
-  {
-    "date": "2026-10-26",
-    "artist": "Bryan Adams",
-    "title": "(Everything I Do) I Do It for You",
-    "release_year": 1991,
-    "de_peak": 1,
-    "uk_peak": 1,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Bryan%20Adams%20(Everything%20I%20Do)%20I%20Do%20It%20for%20You",
-    "background": "„(Everything I Do) I Do It for You“ ist eine Power-Ballade des kanadischen Singer-Songwriters Bryan Adams aus dem Jahr 1991. Das von Adams, Michael Kamen und Robert John „Mutt“ Lange geschriebene Stück erschien als Lead-Single sowohl für den Soundtrack des Films „Robin Hood: Prince of Thieves“ als auch für Adams' sechstes Studioalbum „Waking Up the Neighbours“. Das dazugehörige Musikvideo entstand unter der Regie von Julien Temple.",
-    "fact_1": "Mit mehr als 15 Millionen verkauften Exemplaren weltweit ist der Titel der erfolgreichste Song von Bryan Adams und gehört zu den meistverkauften Singles aller Zeiten.",
-    "fact_2": "Das Lied wurde weltweit von hunderten verschiedenen Sängern und Künstlern gecovert.",
-    "source_url": "https://en.wikipedia.org/wiki/(Everything_I_Do)_I_Do_It_for_You"
   }
 ]
