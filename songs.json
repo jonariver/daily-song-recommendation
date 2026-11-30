@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-30",
+    "artist": "Billy Idol",
+    "title": "Eyes Without a Face",
+    "release_year": 1984,
+    "de_peak": 10,
+    "uk_peak": 18,
+    "us_peak": 4,
+    "youtube_url": "https://www.youtube.com/results?search_query=Billy%20Idol%20Eyes%20Without%20a%20Face",
+    "background": "„Eyes Without a Face“ ist ein Song des englischen Rocksängers Billy Idol aus seinem zweiten Studioalbum „Rebel Yell“ aus dem Jahr 1983. Die Auskopplung erschien im April 1984 in den USA sowie im Juni 1984 im Vereinigten Königreich als zweite Single des Albums. Im Vergleich zu den meisten anderen Singles der Platte zeichnet sich diese Ballade durch einen deutlich sanfteren Charakter aus.",
+    "fact_1": "Der Titel des Songs wurde von dem französischen Horrorfilm „Les yeux sans visage“ aus dem Jahr 1960 entliehen.",
+    "fact_2": "Das Stück hebt sich stilistisch als sanftere Ballade von den übrigen Singles des Albums ab.",
+    "source_url": "https://en.wikipedia.org/wiki/Eyes_Without_a_Face_(song)"
+  },
+  {
     "date": "2026-11-29",
     "artist": "The Cars",
     "title": "Drive",
@@ -418,19 +432,5 @@
     "fact_1": "Obwohl der Song anfänglich zu einigen Kontroversen zwischen Sinéad O'Connor und Prince führte, legten die beiden ihre Streitigkeiten in den Jahren vor seinem Tod 2016 bei.",
     "fact_2": "Prince spielte den Song später regelmäßig bei seinen Live-Auftritten und eine Soloversion von ihm erschien im Jahr 2018.",
     "source_url": "https://en.wikipedia.org/wiki/Nothing_Compares_2_U"
-  },
-  {
-    "date": "2026-10-27",
-    "artist": "Lady Gaga & Bradley Cooper",
-    "title": "Shallow",
-    "release_year": 2018,
-    "de_peak": 4,
-    "uk_peak": 1,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Lady%20Gaga%20%26%20Bradley%20Cooper%20Shallow",
-    "background": "„Shallow“ ist ein Song der US-amerikanischen Sängerin Lady Gaga und des US-amerikanischen Schauspielers Bradley Cooper, der im September 2018 als Hauptsingle zum Film „A Star Is Born“ erschien. Die Power-Ballade vereint Elemente aus Rock, Country sowie Folk-Pop und bildet einen zentralen Moment in der Handlung des Films. Geschrieben wurde das Stück von Lady Gaga zusammen mit Mark Ronson, Anthony Rossomando und Andrew Wyatt.",
-    "fact_1": "Die Szene, in der die beiden Charaktere den Song gemeinsam auf der Bühne singen, wurde vor einem echten Live-Publikum im Greek Theater in Los Angeles gedreht.",
-    "fact_2": "Der Titel gewann zahlreiche große Preise, darunter den Oscar für den besten Filmsong, einen Golden Globe, einen BAFTA Award sowie zwei Grammy Awards.",
-    "source_url": "https://en.wikipedia.org/wiki/Shallow_(Lady_Gaga_and_Bradley_Cooper_song)"
   }
 ]
