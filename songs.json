@@ -1,17 +1,31 @@
 [
   {
+    "date": "2026-12-01",
+    "artist": "Carly Rae Jepsen",
+    "title": "Call Me Maybe",
+    "release_year": 2011,
+    "de_peak": 1,
+    "uk_peak": 1,
+    "us_peak": 1,
+    "youtube_url": "https://www.youtube.com/results?search_query=Carly%20Rae%20Jepsen%20Call%20Me%20Maybe",
+    "background": "„Call Me Maybe“ ist ein Song der kanadischen Singer-Songwriterin Carly Rae Jepsen, der ursprünglich von ihr und Tavish Crowe als Folksong geschrieben wurde. Erst durch die Produktion von Josh Ramsay wandelte sich das Stück in einen Pop-Track. Inhaltlich behandelt das Lied die überraschenden Hürden, die eine Liebe auf den ersten Blick mit sich bringt.",
+    "fact_1": "Im Musikvideo versucht die Hauptfigur die Aufmerksamkeit ihres Nachbarn zu erlangen, der am Ende des Videos jedoch seine Nummer einem männlichen Bandmitglied gibt.",
+    "fact_2": "Der Song wurde nicht nur von verschiedenen Künstlern gecovert, sondern unter anderem auch vom Krümelmonster aus der Sesamstraße parodiert.",
+    "source_url": "https://en.wikipedia.org/wiki/Call_Me_Maybe"
+  },
+  {
     "date": "2026-11-30",
-    "artist": "Billy Idol",
-    "title": "Eyes Without a Face",
+    "artist": "Tina Turner",
+    "title": "What's Love Got to Do with It",
     "release_year": 1984,
-    "de_peak": 10,
-    "uk_peak": 18,
-    "us_peak": 4,
-    "youtube_url": "https://www.youtube.com/results?search_query=Billy%20Idol%20Eyes%20Without%20a%20Face",
-    "background": "„Eyes Without a Face“ ist ein Song des englischen Rocksängers Billy Idol aus seinem zweiten Studioalbum „Rebel Yell“ aus dem Jahr 1983. Die Auskopplung erschien im April 1984 in den USA sowie im Juni 1984 im Vereinigten Königreich als zweite Single des Albums. Im Vergleich zu den meisten anderen Singles der Platte zeichnet sich diese Ballade durch einen deutlich sanfteren Charakter aus.",
-    "fact_1": "Der Titel des Songs wurde von dem französischen Horrorfilm „Les yeux sans visage“ aus dem Jahr 1960 entliehen.",
-    "fact_2": "Das Stück hebt sich stilistisch als sanftere Ballade von den übrigen Singles des Albums ab.",
-    "source_url": "https://en.wikipedia.org/wiki/Eyes_Without_a_Face_(song)"
+    "de_peak": 2,
+    "uk_peak": 3,
+    "us_peak": 1,
+    "youtube_url": "https://www.youtube.com/results?search_query=Tina%20Turner%20What's%20Love%20Got%20to%20Do%20with%20It",
+    "background": "Der von Graham Lyle und Terry Britten geschriebene Song „What's Love Got to Do with It“ wurde von Tina Turner für ihr fünftes Studioalbum „Private Dancer“ aufgenommen und im Mai 1984 veröffentlicht. Die Veröffentlichung entwickelte sich zu ihrer meistverkauften Single. Im Jahr 1993 wurde der Titel des Liedes zudem als Name für den biografischen Film über ihr Leben verwendet.",
+    "fact_1": "Mit damals 44 Jahren wurde Tina Turner die älteste Solokünstlerin, die die Spitze der US-amerikanischen Billboard Hot 100 erreichte.",
+    "fact_2": "Bei den 27. Grammy Awards wurde der Song mit drei Preisen ausgezeichnet: Record of the Year, Song of the Year und Best Female Pop Vocal Performance.",
+    "source_url": "https://en.wikipedia.org/wiki/What%27s_Love_Got_to_Do_with_It_(song)"
   },
   {
     "date": "2026-11-29",
@@ -418,19 +432,5 @@
     "fact_1": "Der Song erhielt drei Nominierungen bei den Grammy Awards 1989 und gewann die Auszeichnung für die beste weibliche Pop-Gesangsdarbietung (Best Female Pop Vocal Performance).",
     "fact_2": "Nachdem der Country-Sänger Luke Combs den Song 2023 gecovert hatte, gewann Chapman als erste schwarze Person den Country Music Association Award für den „Song of the Year“.",
     "source_url": "https://en.wikipedia.org/wiki/Fast_Car"
-  },
-  {
-    "date": "2026-10-29",
-    "artist": "Sinéad O'Connor",
-    "title": "Nothing Compares 2 U",
-    "release_year": 1990,
-    "de_peak": 1,
-    "uk_peak": 1,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Sin%C3%A9ad%20O'Connor%20Nothing%20Compares%202%20U",
-    "background": "Der Song „Nothing Compares 2 U“ wurde 1985 ursprünglich von dem US-amerikanischen Musiker Prince für sein Projekt The Family geschrieben. Große Bekanntheit erlangte das Lied 1990, als die irische Sängerin Sinéad O'Connor eine Coverversion für ihr Studioalbum „I Do Not Want What I Haven't Got“ aufnahm. Das Stück drückt die tiefen Sehnsüchte einer verlassenen Person aus und entwickelte sich zu O'Connors Markenzeichen.",
-    "fact_1": "Obwohl der Song anfänglich zu einigen Kontroversen zwischen Sinéad O'Connor und Prince führte, legten die beiden ihre Streitigkeiten in den Jahren vor seinem Tod 2016 bei.",
-    "fact_2": "Prince spielte den Song später regelmäßig bei seinen Live-Auftritten und eine Soloversion von ihm erschien im Jahr 2018.",
-    "source_url": "https://en.wikipedia.org/wiki/Nothing_Compares_2_U"
   }
 ]
