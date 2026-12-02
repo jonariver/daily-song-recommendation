@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-02",
+    "artist": "Imagine Dragons",
+    "title": "Radioactive",
+    "release_year": 2012,
+    "de_peak": 4,
+    "uk_peak": 12,
+    "us_peak": 3,
+    "youtube_url": "https://www.youtube.com/results?search_query=Imagine%20Dragons%20Radioactive",
+    "background": "\"Radioactive\" ist ein Song der US-amerikanischen Pop-Rock-Band Imagine Dragons, der ursprünglich auf ihrer EP Continued Silence und später als Lead-Single ihres Debütalbums Night Visions (2012) erschien. Musikalisch verarbeitet das Stück Electronic Rock sowie Alternative Rock und enthält Elemente von Dubstep.",
+    "fact_1": "Durch den intensiven Einsatz in verschiedenen Werbespots und Trailern entwickelte sich das Lied zu einem Überraschungserfolg.",
+    "fact_2": "Der Song gewann einen Grammy Award für die beste Rock-Performance, bei dessen Verleihung die Band auch einen Remix gemeinsam mit dem Rapper Kendrick Lamar präsentierte.",
+    "source_url": "https://en.wikipedia.org/wiki/Radioactive_(Imagine_Dragons_song)"
+  },
+  {
     "date": "2026-12-01",
     "artist": "Carly Rae Jepsen",
     "title": "Call Me Maybe",
@@ -418,19 +432,5 @@
     "fact_1": "Das Hauptriff des Songs wurde von Gitarrist John McCurry geschrieben, der es bereits zwei Jahre zuvor für den Song „Encircled“ von John Waite verwendet hatte.",
     "fact_2": "Ultimate Classic Rock wählte das Lied auf Platz 7 der besten Alice-Cooper-Songs und lobte, dass Coopers Intensität die 80er-Jahre-Pop-Metal-Nummer auf ein ganz neues Niveau hebe.",
     "source_url": "https://en.wikipedia.org/wiki/Poison_(Alice_Cooper_song)"
-  },
-  {
-    "date": "2026-10-30",
-    "artist": "Tracy Chapman",
-    "title": "Fast Car",
-    "release_year": 1988,
-    "de_peak": 10,
-    "uk_peak": 4,
-    "us_peak": 6,
-    "youtube_url": "https://www.youtube.com/results?search_query=Tracy%20Chapman%20Fast%20Car",
-    "background": "„Fast Car“ ist die Debütsingle der US-amerikanischen Singer-Songwriterin Tracy Chapman und erschien im April 1988 bei Elektra Records. Der Song diente als Lead-Single ihres selbstbetitelten Debüt-Studioalbums. Chapmans Auftritt beim Tributkonzert zum 70. Geburtstag von Nelson Mandela im Juni 1988 verhalf dem Lied zu großem Erfolg.",
-    "fact_1": "Der Song erhielt drei Nominierungen bei den Grammy Awards 1989 und gewann die Auszeichnung für die beste weibliche Pop-Gesangsdarbietung (Best Female Pop Vocal Performance).",
-    "fact_2": "Nachdem der Country-Sänger Luke Combs den Song 2023 gecovert hatte, gewann Chapman als erste schwarze Person den Country Music Association Award für den „Song of the Year“.",
-    "source_url": "https://en.wikipedia.org/wiki/Fast_Car"
   }
 ]
