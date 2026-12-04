@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-04",
+    "artist": "Snap!",
+    "title": "Rhythm Is a Dancer",
+    "release_year": 1992,
+    "de_peak": 1,
+    "uk_peak": 1,
+    "us_peak": 5,
+    "youtube_url": "https://www.youtube.com/results?search_query=Snap!%20Rhythm%20Is%20a%20Dancer",
+    "background": "\"Rhythm Is a Dancer\" ist ein Song der deutschen Eurodance-Gruppe Snap! mit dem Gesang der US-amerikanischen Sängerin Thea Austin, der im März 1992 veröffentlicht wurde. Er erschien als zweite Single ihres zweiten Studioalbums \"The Madman's Return\". Geschrieben wurde das Stück unter anderem von den deutschen Produzenten Michael Münzing und Luca Anzilotti unter ihren Pseudonymen Benito Benites und John \"Virgo\" Garrett III.",
+    "fact_1": "Der Song war ursprünglich gar nicht als Single-Auskopplung vorgesehen; erst nach positiven Reaktionen in der Diskothek \"Omen\" entschied sich das Label für eine Veröffentlichung.",
+    "fact_2": "Rapper Turbo B lehnte den Track beim ersten Hören zunächst ab, steuerte später aber dennoch eine Rap-Strophe bei.",
+    "source_url": "https://en.wikipedia.org/wiki/Rhythm_Is_a_Dancer"
+  },
+  {
     "date": "2026-12-02",
     "artist": "Imagine Dragons",
     "title": "Radioactive",
@@ -418,19 +432,5 @@
     "fact_1": "Die Band spielte den Song während der Abschlussfeier der Sommerolympiade 2000 aufgrund seiner politischen Botschaft ohne die Erlaubnis des IOC live.",
     "fact_2": "Im Mai 2001 wählte ein 100-köpfiges Branchenpanel der Australasian Performing Right Association den Titel auf Platz drei der besten australischen Songs aller Zeiten.",
     "source_url": "https://en.wikipedia.org/wiki/Beds_Are_Burning"
-  },
-  {
-    "date": "2026-10-31",
-    "artist": "Alice Cooper",
-    "title": "Poison",
-    "release_year": 1989,
-    "de_peak": 19,
-    "uk_peak": 2,
-    "us_peak": 7,
-    "youtube_url": "https://www.youtube.com/results?search_query=Alice%20Cooper%20Poison",
-    "background": "„Poison“ ist ein Song des US-amerikanischen Musikers Alice Cooper, der von Cooper, dem Produzenten Desmond Child und dem Gitarristen John McCurry geschrieben wurde. Die Single erschien im Juli 1989 aus seinem 18. Album „Trash“. Das Stück entwickelte sich zu einer der erfolgreichsten Singles von Alice Cooper.",
-    "fact_1": "Das Hauptriff des Songs wurde von Gitarrist John McCurry geschrieben, der es bereits zwei Jahre zuvor für den Song „Encircled“ von John Waite verwendet hatte.",
-    "fact_2": "Ultimate Classic Rock wählte das Lied auf Platz 7 der besten Alice-Cooper-Songs und lobte, dass Coopers Intensität die 80er-Jahre-Pop-Metal-Nummer auf ein ganz neues Niveau hebe.",
-    "source_url": "https://en.wikipedia.org/wiki/Poison_(Alice_Cooper_song)"
   }
 ]
