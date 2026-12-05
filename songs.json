@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-05",
+    "artist": "Philip Bailey & Phil Collins",
+    "title": "Easy Lover",
+    "release_year": 1984,
+    "de_peak": 5,
+    "uk_peak": 1,
+    "us_peak": 2,
+    "youtube_url": "https://www.youtube.com/results?search_query=Philip%20Bailey%20%26%20Phil%20Collins%20Easy%20Lover",
+    "background": "\"Easy Lover\" ist ein Duett von Philip Bailey (Earth, Wind & Fire) und Phil Collins (Genesis), das gemeinsam von Bailey, Collins und Nathan East geschrieben wurde. Das Lied erschien erstmals 1984 auf Baileys Soloalbum \"Chinese Wall\" und ist sein einziger US-Top-40-Hit als Solokünstler.",
+    "fact_1": "Der Song gewann 1985 einen MTV Video Music Award in der Kategorie \"Best Overall Performance in a Video\".",
+    "fact_2": "Die World Wrestling Federation nutzte das Lied im März 1985 als Titelsong für die allererste WrestleMania im Madison Square Garden.",
+    "source_url": "https://en.wikipedia.org/wiki/Easy_Lover"
+  },
+  {
     "date": "2026-12-04",
     "artist": "Snap!",
     "title": "Rhythm Is a Dancer",
@@ -418,19 +432,5 @@
     "fact_1": "Das Musikvideo zum Song wurde von Herb Ritts auf Hawaii gedreht, zeigt das Model Helena Christensen und gewann zwei Preise bei den MTV Video Music Awards 1991.",
     "fact_2": "Das Magazin „Dazed“ stellte angesichts der zahlreichen Coverversionen und Verwendungen in Film und Fernsehen die Frage, ob der Titel das einflussreichste Liebeslied der modernen Musik sein könnte.",
     "source_url": "https://en.wikipedia.org/wiki/Wicked_Game"
-  },
-  {
-    "date": "2026-11-01",
-    "artist": "Midnight Oil",
-    "title": "Beds Are Burning",
-    "release_year": 1987,
-    "de_peak": 6,
-    "uk_peak": 6,
-    "us_peak": 17,
-    "youtube_url": "https://www.youtube.com/results?search_query=Midnight%20Oil%20Beds%20Are%20Burning",
-    "background": "„Beds Are Burning“ ist ein Song der australischen Rockband Midnight Oil und der erste Titel ihres sechsten Albums „Diesel and Dust“ aus dem Jahr 1987. Das Stück wurde als zweite Single aus dem Album ausgekoppelt.",
-    "fact_1": "Die Band spielte den Song während der Abschlussfeier der Sommerolympiade 2000 aufgrund seiner politischen Botschaft ohne die Erlaubnis des IOC live.",
-    "fact_2": "Im Mai 2001 wählte ein 100-köpfiges Branchenpanel der Australasian Performing Right Association den Titel auf Platz drei der besten australischen Songs aller Zeiten.",
-    "source_url": "https://en.wikipedia.org/wiki/Beds_Are_Burning"
   }
 ]
