@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-06",
+    "artist": "Kenny Loggins",
+    "title": "Footloose",
+    "release_year": 1984,
+    "de_peak": 4,
+    "uk_peak": 6,
+    "us_peak": 1,
+    "youtube_url": "https://www.youtube.com/results?search_query=Kenny%20Loggins%20Footloose",
+    "background": "Der Song „Footloose“ wurde von dem US-amerikanischen Singer-Songwriter Kenny Loggins ko-geschrieben und im Januar 1984 als erste von zwei Singles für den gleichnamigen Film veröffentlicht. Das Stück gehört zu seinen bekanntesten Titeln und wurde 2018 aufgrund seiner kulturellen und historischen Bedeutung in das National Recording Registry der Library of Congress aufgenommen.",
+    "fact_1": "Der Song war 1985 für einen Academy Award als bester Originalsong nominiert, unterlag jedoch Stevie Wonders „I Just Called to Say I Love You“.",
+    "fact_2": "Die Single-Version unterscheidet sich von der Album-Version durch einen Beginn mit einer Solo-Gitarre anstelle eines Schlagzeug-Intros sowie durch prägnantere Begleitstimmen im Mix.",
+    "source_url": "https://en.wikipedia.org/wiki/Footloose_(song)"
+  },
+  {
     "date": "2026-12-05",
     "artist": "Philip Bailey & Phil Collins",
     "title": "Easy Lover",
@@ -418,19 +432,5 @@
     "fact_1": "Mit geschätzten 14 Millionen verkauften Exemplaren gehört der Song zu den meistverkauften Singles aller Zeiten und hält den Rekord für die meistverkaufte Single eines deutschen Künstlers.",
     "fact_2": "Im Jahr 1991 überreichte die Band Michail Gorbatschow eine Goldene Schallplatte sowie 70.000 US-Dollar an Tantiemen aus der Single zur Unterstützung von Kinderkrankenhäusern.",
     "source_url": "https://en.wikipedia.org/wiki/Wind_of_Change_(Scorpions_song)"
-  },
-  {
-    "date": "2026-11-02",
-    "artist": "Chris Isaak",
-    "title": "Wicked Game",
-    "release_year": 1989,
-    "de_peak": 9,
-    "uk_peak": 10,
-    "us_peak": 6,
-    "youtube_url": "https://www.youtube.com/results?search_query=Chris%20Isaak%20Wicked%20Game",
-    "background": "„Wicked Game“ des US-amerikanischen Musikers Chris Isaak erschien 1989 auf seinem dritten Album „Heart Shaped World“ und wurde von Erik Jacobsen produziert. Nachdem die Single bei ihrer Erstveröffentlichung kaum Beachtung fand, entwickelte sie sich zu einem Überraschungserfolg, als ein Radio-Musikdirektor aus Atlanta das Stück in David Lynchs Film „Wild at Heart“ hörte und im Radio spielte.",
-    "fact_1": "Das Musikvideo zum Song wurde von Herb Ritts auf Hawaii gedreht, zeigt das Model Helena Christensen und gewann zwei Preise bei den MTV Video Music Awards 1991.",
-    "fact_2": "Das Magazin „Dazed“ stellte angesichts der zahlreichen Coverversionen und Verwendungen in Film und Fernsehen die Frage, ob der Titel das einflussreichste Liebeslied der modernen Musik sein könnte.",
-    "source_url": "https://en.wikipedia.org/wiki/Wicked_Game"
   }
 ]
