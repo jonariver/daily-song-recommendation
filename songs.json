@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-08",
+    "artist": "INXS",
+    "title": "Need You Tonight",
+    "release_year": 1987,
+    "de_peak": 16,
+    "uk_peak": 2,
+    "us_peak": 1,
+    "youtube_url": "https://www.youtube.com/results?search_query=INXS%20Need%20You%20Tonight",
+    "background": "\"Need You Tonight\" ist ein Song der australischen Rockband INXS, der 1987 als Lead-Single ihres sechsten Studioalbums „Kick“ veröffentlicht wurde. Das Stück entwickelte sich weltweit zu einem großen Charterfolg.",
+    "fact_1": "Nach der Ausstrahlung der Miniserie „INXS: Never Tear Us Apart“ im Februar 2014 stieg der Song durch Download-Verkäufe erneut in die australischen Charts ein.",
+    "fact_2": "Im Januar 2018 wurde das Lied im Rahmen der „Ozzest 100“ von Triple M auf Platz 69 der „australischsten“ Songs aller Zeiten gewählt.",
+    "source_url": "https://en.wikipedia.org/wiki/Need_You_Tonight"
+  },
+  {
     "date": "2026-12-07",
     "artist": "George Michael",
     "title": "Careless Whisper",
@@ -418,19 +432,5 @@
     "fact_1": "Das dazugehörige Musikvideo wurde unter der Regie von Russell Mulcahy in der englischen Grafschaft Surrey gedreht.",
     "fact_2": "In den USA verhinderte der Erfolg des Songs, dass mit „Making Love Out of Nothing at All“ von Air Supply ein weiteres von Jim Steinman geschriebenes Lied die Spitzenposition erreichte.",
     "source_url": "https://en.wikipedia.org/wiki/Total_Eclipse_of_the_Heart"
-  },
-  {
-    "date": "2026-11-05",
-    "artist": "Wham!",
-    "title": "Wake Me Up Before You Go-Go",
-    "release_year": 1984,
-    "de_peak": 2,
-    "uk_peak": 1,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Wham!%20Wake%20Me%20Up%20Before%20You%20Go-Go",
-    "background": "„Wake Me Up Before You Go-Go“ ist ein Song des britischen Pop-Duos Wham!, der am 14. Mai 1984 erstmals als Single im Vereinigten Königreich veröffentlicht wurde. Das Stück wurde von George Michael geschrieben und produziert.",
-    "fact_1": "Im Musikvideo tragen George Michael und Andrew Ridgeley übergroße T-Shirts mit der Aufschrift „CHOOSE LIFE“, die von Katharine Hamnett entworfen wurden und einen Modetrend auslösten.",
-    "fact_2": "Auf der Liste der 100 besten Songs der 80er-Jahre des Fernsehsenders VH1 belegte das Lied Platz 28.",
-    "source_url": "https://en.wikipedia.org/wiki/Wake_Me_Up_Before_You_Go-Go"
   }
 ]
