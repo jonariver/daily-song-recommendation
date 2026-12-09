@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-09",
+    "artist": "Fleetwood Mac",
+    "title": "Little Lies",
+    "release_year": 1987,
+    "de_peak": 3,
+    "uk_peak": 5,
+    "us_peak": 4,
+    "youtube_url": "https://www.youtube.com/results?search_query=Fleetwood%20Mac%20Little%20Lies",
+    "background": "\"Little Lies\" ist ein Song der britisch-amerikanischen Rockband Fleetwood Mac aus ihrem 1987 erschienenen, vierzehnten Studioalbum \"Tango in the Night\". Das Lied wurde am 14. August 1987 als dritte Single des Albums von Warner Bros. Records veröffentlicht. Der Hauptgesang wird von Bandmitglied Christine McVie vorgetragen.",
+    "fact_1": "Christine McVie verfasste den Song gemeinsam mit ihrem damaligen Ehemann Eddy Quintela.",
+    "fact_2": "Während Christine McVie die Strophen singt, ist im Refrain Begleitgesang von Lindsey Buckingham und Stevie Nicks zu hören.",
+    "source_url": "https://en.wikipedia.org/wiki/Little_Lies"
+  },
+  {
     "date": "2026-12-08",
     "artist": "INXS",
     "title": "Need You Tonight",
@@ -418,19 +432,5 @@
     "fact_1": "",
     "fact_2": "",
     "source_url": ""
-  },
-  {
-    "date": "2026-11-06",
-    "artist": "Bonnie Tyler",
-    "title": "Total Eclipse of the Heart",
-    "release_year": 1983,
-    "de_peak": 16,
-    "uk_peak": 1,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Bonnie%20Tyler%20Total%20Eclipse%20of%20the%20Heart",
-    "background": "„Total Eclipse of the Heart“ ist die Hauptsingle der walisischen Sängerin Bonnie Tyler aus ihrem fünften Studioalbum „Faster Than the Speed of Night“ aus dem Jahr 1983. Das Lied wurde von Jim Steinman geschrieben sowie produziert und ist ein Duett mit Rory Dodd. Es entwickelte sich zu Tylers größtem Erfolg und verkaufte sich weltweit über 13 Millionen Mal.",
-    "fact_1": "Das dazugehörige Musikvideo wurde unter der Regie von Russell Mulcahy in der englischen Grafschaft Surrey gedreht.",
-    "fact_2": "In den USA verhinderte der Erfolg des Songs, dass mit „Making Love Out of Nothing at All“ von Air Supply ein weiteres von Jim Steinman geschriebenes Lied die Spitzenposition erreichte.",
-    "source_url": "https://en.wikipedia.org/wiki/Total_Eclipse_of_the_Heart"
   }
 ]
