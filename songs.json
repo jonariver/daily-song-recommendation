@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-10",
+    "artist": "Queen",
+    "title": "Radio Ga Ga",
+    "release_year": 1984,
+    "de_peak": 2,
+    "uk_peak": 2,
+    "us_peak": 16,
+    "youtube_url": "https://www.youtube.com/results?search_query=Queen%20Radio%20Ga%20Ga",
+    "background": "„Radio Ga Ga“ ist ein Song der britischen Rockband Queen aus dem Jahr 1984, der vom Schlagzeuger Roger Taylor geschrieben wurde. Das Stück erschien als Eröffnungstrack des Albums „The Works“ und stellt eine nostalgische Verteidigung des Radioformats dar.",
+    "fact_1": "Es war das erste Mal, dass ein einzeln Roger Taylor zugeschriebener Song als A-Seite einer Single in der Heimat der Band ausgewählt wurde.",
+    "fact_2": "Das Musikvideo zum Song verwendet Bildmaterial aus dem Stummfilm-Klassiker „Metropolis“ von 1927.",
+    "source_url": "https://en.wikipedia.org/wiki/Radio_Ga_Ga"
+  },
+  {
     "date": "2026-12-09",
     "artist": "Fleetwood Mac",
     "title": "Little Lies",
@@ -418,19 +432,5 @@
     "fact_1": "Das dazugehörige Musikvideo von Regisseur James Lees zeigt die Band bei einem Auftritt im Erdgeschoss eines Gebäudes direkt unter einer Kirchengemeinde im Obergeschoss.",
     "fact_2": "Im September 2023 veröffentlichte OneRepublic eine neu gestaltete Version des Songs mit einem langsameren Tempo und einer neuen Begleitspur.",
     "source_url": "https://en.wikipedia.org/wiki/Counting_Stars"
-  },
-  {
-    "date": "2026-11-07",
-    "artist": "Beyoncé feat. Jay-Z",
-    "title": "Crazy in Love",
-    "release_year": 2003,
-    "de_peak": 6,
-    "uk_peak": 1,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Beyonc%C3%A9%20feat.%20Jay-Z%20Crazy%20in%20Love",
-    "background": "",
-    "fact_1": "",
-    "fact_2": "",
-    "source_url": ""
   }
 ]
