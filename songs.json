@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-11",
+    "artist": "Maroon 5 feat. Christina Aguilera",
+    "title": "Moves Like Jagger",
+    "release_year": 2011,
+    "de_peak": 2,
+    "uk_peak": 2,
+    "us_peak": 1,
+    "youtube_url": "https://www.youtube.com/results?search_query=Maroon%205%20feat.%20Christina%20Aguilera%20Moves%20Like%20Jagger",
+    "background": "„Moves like Jagger“ ist ein Electropop-Song der US-amerikanischen Pop-Rock-Band Maroon 5 unter Mitwirkung von Christina Aguilera, der im Juni 2011 erschien. Das Stück kombiniert moderne Disco-Elemente mit Synthesizern sowie elektronischem Schlagzeug. Der Text thematisiert den Versuch, eine Person mit Tanzschritten zu beeindrucken, die mit denen von Mick Jagger verglichen werden.",
+    "fact_1": "Das von Jonas Åkerlund gedrehte Musikvideo enthält altes Archivmaterial von Mick Jagger und seinen ikonischen Tanzbewegungen.",
+    "fact_2": "Der Song wurde im Juni 2011 erstmals in einer Episode der Show „The Voice“ aufgeführt, bei der Adam Levine und Christina Aguilera beide als Coaches mitwirkten.",
+    "source_url": "https://en.wikipedia.org/wiki/Moves_like_Jagger"
+  },
+  {
     "date": "2026-12-10",
     "artist": "Queen",
     "title": "Radio Ga Ga",
@@ -418,19 +432,5 @@
     "fact_1": "Der Song wurde von Giancarlo Bigazzi, Steve Piccolo und Raf geschrieben und löste die Dominanz von Titeln im Italo-Disco-Stil in den europäischen Charts der 1980er-Jahre aus.",
     "fact_2": "Im Laufe der Jahre entstanden zahlreiche Neuaufnahmen des Stücks, darunter ein Dance-Remake von Laura Branigan im Jahr 2004 sowie Versionen von Ricky Martin, Royal Gigolos, Infernal und Fast Boy.",
     "source_url": "https://en.wikipedia.org/wiki/Self_Control_(Raf_song)"
-  },
-  {
-    "date": "2026-11-08",
-    "artist": "OneRepublic",
-    "title": "Counting Stars",
-    "release_year": 2013,
-    "de_peak": 1,
-    "uk_peak": 1,
-    "us_peak": 2,
-    "youtube_url": "https://www.youtube.com/results?search_query=OneRepublic%20Counting%20Stars",
-    "background": "\"Counting Stars\" ist ein Song der US-amerikanischen Pop-Rock-Band OneRepublic aus ihrem dritten Studioalbum Native (2013). Das Stück wurde von Leadsänger Ryan Tedder geschrieben und zusammen mit Noel Zancanella produziert. Es erschien am 14. Juni 2013 als zweite Single des Albums.",
-    "fact_1": "Das dazugehörige Musikvideo von Regisseur James Lees zeigt die Band bei einem Auftritt im Erdgeschoss eines Gebäudes direkt unter einer Kirchengemeinde im Obergeschoss.",
-    "fact_2": "Im September 2023 veröffentlichte OneRepublic eine neu gestaltete Version des Songs mit einem langsameren Tempo und einer neuen Begleitspur.",
-    "source_url": "https://en.wikipedia.org/wiki/Counting_Stars"
   }
 ]
