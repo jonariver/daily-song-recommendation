@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-12",
+    "artist": "Avril Lavigne",
+    "title": "Complicated",
+    "release_year": 2002,
+    "de_peak": 3,
+    "uk_peak": 3,
+    "us_peak": 2,
+    "youtube_url": "https://www.youtube.com/results?search_query=Avril%20Lavigne%20Complicated",
+    "background": "„Complicated“ ist die Debütsingle der kanadischen Singer-Songwriterin Avril Lavigne aus ihrem Debütalbum Let Go aus dem Jahr 2002. Der von Lavigne und dem Produzententeam The Matrix geschriebene Song handelt davon, ehrlich zu sich selbst zu sein, anstatt sich zu verstellen. Von Musikkritikern wurde das Stück als mitreißender Pop-Rock positiv aufgenommen.",
+    "fact_1": "Der Song verbrachte 16 aufeinanderfolgende Wochen auf Platz eins der Billboard Adult Top 40 und brach damit den Rekord von Natalie Imbruglias „Torn“.",
+    "fact_2": "„Complicated“ erhielt zwei Grammy-Nominierungen in den Kategorien „Song of the Year“ und „Best Female Pop Vocal Performance“.",
+    "source_url": "https://en.wikipedia.org/wiki/Complicated_(Avril_Lavigne_song)"
+  },
+  {
     "date": "2026-12-11",
     "artist": "Maroon 5 feat. Christina Aguilera",
     "title": "Moves Like Jagger",
@@ -418,19 +432,5 @@
     "fact_1": "Auf der 12-Zoll-Maxi-Single wurde der Song im Vereinigten Königreich zusammen mit dem Titel „Red Eye“ auf der A-Seite veröffentlicht.",
     "fact_2": "Obwohl „Your Love Is King“ in den britischen Charts höher platziert war, gilt „Smooth Operator“ als der international größte Erfolg der Band.",
     "source_url": "https://en.wikipedia.org/wiki/Smooth_Operator"
-  },
-  {
-    "date": "2026-11-09",
-    "artist": "Laura Branigan",
-    "title": "Self Control",
-    "release_year": 1984,
-    "de_peak": 1,
-    "uk_peak": 5,
-    "us_peak": 7,
-    "youtube_url": "https://www.youtube.com/results?search_query=Laura%20Branigan%20Self%20Control",
-    "background": "„Self Control“ wurde 1984 ursprünglich von dem italienischen Sänger Raf veröffentlicht und im selben Jahr von der US-amerikanischen Sängerin Laura Branigan gecovert. Branigans Interpretation entwickelte sich zu einem der prägenden Songs der 1980er-Jahre. Sowohl das Original als auch das Cover feierten Mitte 1984 in ganz Europa große kommerzielle Erfolge.",
-    "fact_1": "Der Song wurde von Giancarlo Bigazzi, Steve Piccolo und Raf geschrieben und löste die Dominanz von Titeln im Italo-Disco-Stil in den europäischen Charts der 1980er-Jahre aus.",
-    "fact_2": "Im Laufe der Jahre entstanden zahlreiche Neuaufnahmen des Stücks, darunter ein Dance-Remake von Laura Branigan im Jahr 2004 sowie Versionen von Ricky Martin, Royal Gigolos, Infernal und Fast Boy.",
-    "source_url": "https://en.wikipedia.org/wiki/Self_Control_(Raf_song)"
   }
 ]
