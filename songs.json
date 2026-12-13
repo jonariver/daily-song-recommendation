@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-13",
+    "artist": "Culture Club",
+    "title": "Do You Really Want to Hurt Me",
+    "release_year": 1982,
+    "de_peak": 1,
+    "uk_peak": 1,
+    "us_peak": 2,
+    "youtube_url": "https://www.youtube.com/results?search_query=Culture%20Club%20Do%20You%20Really%20Want%20to%20Hurt%20Me",
+    "background": "\"Do You Really Want to Hurt Me\" ist ein Song der englischen New-Wave-Band Culture Club. Die Ballade erschien im September 1982 und entwickelte sich zum ersten großen Hit der Gruppe.",
+    "fact_1": "Das Stück stammt vom mit Platin ausgezeichneten Debütalbum \"Kissing to Be Clever\".",
+    "fact_2": "In den Vereinigten Staaten erschien die Single im November 1982 und erreichte dort für drei Wochen Platz 2 der Charts.",
+    "source_url": "https://en.wikipedia.org/wiki/Do_You_Really_Want_to_Hurt_Me"
+  },
+  {
     "date": "2026-12-12",
     "artist": "Avril Lavigne",
     "title": "Complicated",
@@ -418,19 +432,5 @@
     "fact_1": "Das unter der Regie von Diane Martel in Malibu gedrehte Musikvideo lief auf MTV in hoher Rotation.",
     "fact_2": "Neben einer spanischen Version namens „Genio Atrapado“ erschien 2008 mit „Genie 2.0“ auch ein Elektropop-Remake des Songs.",
     "source_url": "https://en.wikipedia.org/wiki/Genie_in_a_Bottle"
-  },
-  {
-    "date": "2026-11-10",
-    "artist": "Sade",
-    "title": "Smooth Operator",
-    "release_year": 1984,
-    "de_peak": 11,
-    "uk_peak": 19,
-    "us_peak": 5,
-    "youtube_url": "https://www.youtube.com/results?search_query=Sade%20Smooth%20Operator",
-    "background": "„Smooth Operator“ ist ein Song der englischen Band Sade aus ihrem Debütstudioalbum „Diamond Life“ aus dem Jahr 1984. Das von Sade Adu und Ray St. John geschriebene Stück erschien im selben Jahr als dritte Single des Albums im Vereinigten Königreich. Es entwickelte sich zum internationalen Durchbruch der Formation und zu ihrer weltweit erfolgreichsten Single.",
-    "fact_1": "Auf der 12-Zoll-Maxi-Single wurde der Song im Vereinigten Königreich zusammen mit dem Titel „Red Eye“ auf der A-Seite veröffentlicht.",
-    "fact_2": "Obwohl „Your Love Is King“ in den britischen Charts höher platziert war, gilt „Smooth Operator“ als der international größte Erfolg der Band.",
-    "source_url": "https://en.wikipedia.org/wiki/Smooth_Operator"
   }
 ]
