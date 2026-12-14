@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-14",
+    "artist": "ABBA",
+    "title": "The Winner Takes It All",
+    "release_year": 1980,
+    "de_peak": 3,
+    "uk_peak": 1,
+    "us_peak": 8,
+    "youtube_url": "https://www.youtube.com/results?search_query=ABBA%20The%20Winner%20Takes%20It%20All",
+    "background": "\"The Winner Takes It All\" von ABBA wurde am 21. Juli 1980 als Leadsingle des siebten Studioalbums \"Super Trouper\" veröffentlicht. Die von Björn Ulvaeus und Benny Andersson verfasste Ballade wird von Agnetha Fältskog gesungen und thematisiert das Ende einer Beziehung. Obwohl Ulvaeus bestritt, dass das Lied von seiner eigenen Scheidung von Fältskog handelt, gab er an, dass es die Erfahrungen einer Scheidung beschreibt.",
+    "fact_1": "In einer Umfrage für eine Sendung von Channel Five im Jahr 2006 wurde das Stück zu Großbritanniens beliebtetem Trennungssong gewählt.",
+    "fact_2": "Der Song wurde von zahlreichen Künstlern gecovert, darunter Cher und Susan Boyle.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Winner_Takes_It_All"
+  },
+  {
     "date": "2026-12-13",
     "artist": "Culture Club",
     "title": "Do You Really Want to Hurt Me",
@@ -418,19 +432,5 @@
     "fact_1": "Justin Timberlake präsentierte den Song erstmals im Fernsehen während des Pausenakts im Finale des Eurovision Song Contest 2016.",
     "fact_2": "Im Mai 2019 wurde das Musikvideo zum ersten Video von Justin Timberlake, das auf YouTube eine Milliarde Aufrufe erreichte.",
     "source_url": "https://en.wikipedia.org/wiki/Can%27t_Stop_the_Feeling!"
-  },
-  {
-    "date": "2026-11-12",
-    "artist": "Christina Aguilera",
-    "title": "Genie in a Bottle",
-    "release_year": 1999,
-    "de_peak": 1,
-    "uk_peak": 1,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Christina%20Aguilera%20Genie%20in%20a%20Bottle",
-    "background": "\"Genie in a Bottle\" wurde von Pam Sheyne, Steve Kipner und David Frank geschrieben und am 11. Mai 1999 als erste Single aus Christina Aguileras selbstbetiteltem Debütalbum veröffentlicht. Der Song verbindet Soul-Pop, Teen-Pop sowie Dance-Pop mit R&B-Elementen. Inhaltlich nutzt das Stück sexuelle Anspielungen, um Themen wie Selbstachtung und Abstinenz zu thematisieren.",
-    "fact_1": "Das unter der Regie von Diane Martel in Malibu gedrehte Musikvideo lief auf MTV in hoher Rotation.",
-    "fact_2": "Neben einer spanischen Version namens „Genio Atrapado“ erschien 2008 mit „Genie 2.0“ auch ein Elektropop-Remake des Songs.",
-    "source_url": "https://en.wikipedia.org/wiki/Genie_in_a_Bottle"
   }
 ]
