@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-15",
+    "artist": "The Bangles",
+    "title": "Eternal Flame",
+    "release_year": 1989,
+    "de_peak": 4,
+    "uk_peak": 1,
+    "us_peak": 1,
+    "youtube_url": "https://www.youtube.com/results?search_query=The%20Bangles%20Eternal%20Flame",
+    "background": "„Eternal Flame“ ist eine Power-Ballade der US-amerikanischen Pop-Rock-Gruppe The Bangles aus ihrem dritten Studioalbum „Everything“. Das Stück wurde am 23. Januar 1989 über CBS veröffentlicht und von Davitt Sigerson produziert.",
+    "fact_1": "Geschrieben wurde das Lied von Bandmitglied Susanna Hoffs zusammen mit dem etablierten Songwriting-Team Billy Steinberg und Tom Kelly.",
+    "fact_2": "Der Song wurde von zahlreichen Künstlern gecovert, darunter von der australischen Boyband Human Nature und der britischen Girlgroup Atomic Kitten.",
+    "source_url": "https://en.wikipedia.org/wiki/Eternal_Flame_(song)"
+  },
+  {
     "date": "2026-12-14",
     "artist": "ABBA",
     "title": "The Winner Takes It All",
@@ -418,19 +432,5 @@
     "fact_1": "Für das Lied erhielt Haddaway beim deutschen Echo 1994 zwei Auszeichnungen in den Kategorien „Beste nationale Single“ und „Beste nationale Dance Single“.",
     "fact_2": "Das unter der Regie von Volker Hannwacker gedrehte Musikvideo lief auf Musikfernsehsendern wie MTV Europe in hoher Rotation.",
     "source_url": "https://en.wikipedia.org/wiki/What_Is_Love"
-  },
-  {
-    "date": "2026-11-13",
-    "artist": "Justin Timberlake",
-    "title": "Can't Stop the Feeling!",
-    "release_year": 2016,
-    "de_peak": 1,
-    "uk_peak": 2,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Justin%20Timberlake%20Can't%20Stop%20the%20Feeling!",
-    "background": "\"Can't Stop the Feeling!\" ist ein Song des US-amerikanischen Sängers Justin Timberlake, der am 6. Mai 2016 als Hauptsingle des Soundtracks zum Film \"Trolls\" erschien. Timberlake schrieb und produzierte das schnelle Disco-Pop- und Soul-Pop-Stück gemeinsam mit Max Martin und Karl Schuster. Zudem lieh er der Filmfigur „Branch“ seine Stimme und fungierte als ausführender Musikproduzent.",
-    "fact_1": "Justin Timberlake präsentierte den Song erstmals im Fernsehen während des Pausenakts im Finale des Eurovision Song Contest 2016.",
-    "fact_2": "Im Mai 2019 wurde das Musikvideo zum ersten Video von Justin Timberlake, das auf YouTube eine Milliarde Aufrufe erreichte.",
-    "source_url": "https://en.wikipedia.org/wiki/Can%27t_Stop_the_Feeling!"
   }
 ]
