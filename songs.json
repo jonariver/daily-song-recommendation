@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-16",
+    "artist": "Pet Shop Boys",
+    "title": "West End Girls",
+    "release_year": 1985,
+    "de_peak": 2,
+    "uk_peak": 1,
+    "us_peak": 1,
+    "youtube_url": "https://www.youtube.com/results?search_query=Pet%20Shop%20Boys%20West%20End%20Girls",
+    "background": "\"West End Girls\" ist ein Song des englischen Synth-Pop-Duos Pet Shop Boys, der von Neil Tennant und Chris Lowe geschrieben wurde. Die erste Version erschien 1984, bevor der Titel mit dem Produzenten Stephen Hague für das Debütalbum \"Please\" neu aufgenommen wurde. Inhaltlich behandelt das Stück soziale Klassen und den Druck des Innenstadtlebens in London.",
+    "fact_1": "Der Text des Songs greift teilweise auf T. S. Eliots Gedicht \"The Waste Land\" aus dem Jahr 1922 zurück.",
+    "fact_2": "Die Pet Shop Boys führten das Lied bei der Abschlussfeier der Olympischen Sommerspiele 2012 auf.",
+    "source_url": "https://en.wikipedia.org/wiki/West_End_Girls"
+  },
+  {
     "date": "2026-12-15",
     "artist": "The Bangles",
     "title": "Eternal Flame",
@@ -418,19 +432,5 @@
     "fact_1": "Der Song wurde erstmals im März 1972 von Gwen McCrae unter dem Titel „You Were Always on My Mind“ veröffentlicht.",
     "fact_2": "Laut AllMusic gibt es mehr als 300 verschiedene aufgenommene Veröffentlichungen dieses Songs von Dutzenden Interpreten.",
     "source_url": "https://en.wikipedia.org/wiki/Always_on_My_Mind"
-  },
-  {
-    "date": "2026-11-14",
-    "artist": "Haddaway",
-    "title": "What Is Love",
-    "release_year": 1993,
-    "de_peak": 1,
-    "uk_peak": 2,
-    "us_peak": 11,
-    "youtube_url": "https://www.youtube.com/results?search_query=Haddaway%20What%20Is%20Love",
-    "background": "„What Is Love“ ist die im Januar 1993 über Coconut Records erschienene Debütsingle des trinidadischen Sängers Haddaway. Der von Dee Dee Halligan und Karin Hartmann-Eisenblätter geschriebene und produzierte Titel diente als Lead-Single seines Debütalbums „The Album“. Bis heute gilt das Stück als sein bekanntester Song.",
-    "fact_1": "Für das Lied erhielt Haddaway beim deutschen Echo 1994 zwei Auszeichnungen in den Kategorien „Beste nationale Single“ und „Beste nationale Dance Single“.",
-    "fact_2": "Das unter der Regie von Volker Hannwacker gedrehte Musikvideo lief auf Musikfernsehsendern wie MTV Europe in hoher Rotation.",
-    "source_url": "https://en.wikipedia.org/wiki/What_Is_Love"
   }
 ]
