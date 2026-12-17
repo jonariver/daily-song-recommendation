@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-17",
+    "artist": "Spandau Ballet",
+    "title": "True",
+    "release_year": 1983,
+    "de_peak": 9,
+    "uk_peak": 1,
+    "us_peak": 4,
+    "youtube_url": "https://www.youtube.com/results?search_query=Spandau%20Ballet%20True",
+    "background": "Der von Gary Kemp geschriebene Song „True“ wurde im April 1983 als Titeltrack und dritte Single des dritten Studioalbums von Spandau Ballet veröffentlicht. Kemp verarbeitete darin seine Gefühle für Clare Grogan, die Sängerin von Altered Images. Musikalisch ließ er sich dabei von Künstlern wie Marvin Gaye und Al Green beeinflussen.",
+    "fact_1": "Der Titel wurde größtenteils in den Compass Point Studios auf den Bahamas aufgenommen und bezog das neu entdeckte Interesse des Bandmitglieds Steve Norman am Saxophonspiel ein.",
+    "fact_2": "Das Lied wurde unter anderem von Paul Anka im Swing-Stil gecovert und von P.M. Dawn für ihren US-Nummer-eins-Hit „Set Adrift on Memory Bliss“ gesamplet.",
+    "source_url": "https://en.wikipedia.org/wiki/True_(Spandau_Ballet_song)"
+  },
+  {
     "date": "2026-12-16",
     "artist": "Pet Shop Boys",
     "title": "West End Girls",
@@ -418,19 +432,5 @@
     "fact_1": "Bei den Grammy Awards 1996 gewann das Stück gleich drei Auszeichnungen: „Record of the Year“, „Song of the Year“ sowie „Best Male Pop Vocal Performance“.",
     "fact_2": "Zur Promotion der Single wurden zwei verschiedene Musikvideos gedreht, bei denen Matthew Rolston beziehungsweise Joel Schumacher Regie führten.",
     "source_url": "https://en.wikipedia.org/wiki/Kiss_from_a_Rose"
-  },
-  {
-    "date": "2026-11-15",
-    "artist": "Pet Shop Boys",
-    "title": "Always on My Mind",
-    "release_year": 1987,
-    "de_peak": 1,
-    "uk_peak": 1,
-    "us_peak": 4,
-    "youtube_url": "https://www.youtube.com/results?search_query=Pet%20Shop%20Boys%20Always%20on%20My%20Mind",
-    "background": "„Always on My Mind“ ist eine ursprünglich von Wayne Carson, Johnny Christopher und Mark James geschriebene Ballade. Die Pet Shop Boys brachten 1987 eine eigene Hi-NRG- und Synth-Pop-Interpretation des Titels heraus.",
-    "fact_1": "Der Song wurde erstmals im März 1972 von Gwen McCrae unter dem Titel „You Were Always on My Mind“ veröffentlicht.",
-    "fact_2": "Laut AllMusic gibt es mehr als 300 verschiedene aufgenommene Veröffentlichungen dieses Songs von Dutzenden Interpreten.",
-    "source_url": "https://en.wikipedia.org/wiki/Always_on_My_Mind"
   }
 ]
