@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-18",
+    "artist": "OutKast",
+    "title": "Ms. Jackson",
+    "release_year": 2000,
+    "de_peak": 1,
+    "uk_peak": 2,
+    "us_peak": 1,
+    "youtube_url": "https://www.youtube.com/results?search_query=OutKast%20Ms.%20Jackson",
+    "background": "„Ms. Jackson“ ist ein Song des US-amerikanischen Hip-Hop-Duos Outkast, bestehend aus André 3000 und Big Boi. Die Nummer erschien am 24. Oktober 2000 als zweite Single aus ihrem vierten Album Stankonia. Die Veröffentlichung verhalf dem Album zu besseren Verkaufszahlen, nachdem die vorherige Single „B.O.B“ kommerziell hinter den Erwartungen zurückgeblieben war.",
+    "fact_1": "Das Musikvideo unter der Regie von F. Gary Gray zeigt Tiere, die im Takt der Musik nicken, und wurde mit dem MTV Video Music Award für das beste Hip-Hop-Video ausgezeichnet.",
+    "fact_2": "Bei den 44. Grammy Awards gewann der Song die Auszeichnung für die beste Rap-Performance eines Duos oder einer Gruppe.",
+    "source_url": "https://en.wikipedia.org/wiki/Ms._Jackson"
+  },
+  {
     "date": "2026-12-17",
     "artist": "Spandau Ballet",
     "title": "True",
@@ -418,19 +432,5 @@
     "fact_1": "Das Musikvideo unter der Regie von Wayne Isham wurde vielfach parodiert, unter anderem von Blink-182 in deren Video zu „All the Small Things“.",
     "fact_2": "Im Jahr 2021 wurde es das erste Musikvideo der Backstreet Boys, das eine Milliarde Aufrufe auf YouTube erreichte.",
     "source_url": "https://en.wikipedia.org/wiki/I_Want_It_That_Way"
-  },
-  {
-    "date": "2026-11-16",
-    "artist": "Seal",
-    "title": "Kiss from a Rose",
-    "release_year": 1994,
-    "de_peak": 11,
-    "uk_peak": 4,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Seal%20Kiss%20from%20a%20Rose",
-    "background": "„Kiss from a Rose“ ist ein Song des britischen Singer-Songwriters Seal aus seinem zweiten selbstbetitelten Album von 1994. Er wurde im Juli 1994 erstmals von ZTT Records als Single veröffentlicht und war im selben Jahr im Film „The NeverEnding Story III“ enthalten. Ein Jahr später erschien das Lied erneut als Teil des Soundtracks zum Film „Batman Forever“.",
-    "fact_1": "Bei den Grammy Awards 1996 gewann das Stück gleich drei Auszeichnungen: „Record of the Year“, „Song of the Year“ sowie „Best Male Pop Vocal Performance“.",
-    "fact_2": "Zur Promotion der Single wurden zwei verschiedene Musikvideos gedreht, bei denen Matthew Rolston beziehungsweise Joel Schumacher Regie führten.",
-    "source_url": "https://en.wikipedia.org/wiki/Kiss_from_a_Rose"
   }
 ]
