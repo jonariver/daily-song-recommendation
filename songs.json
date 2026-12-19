@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-19",
+    "artist": "Dead or Alive",
+    "title": "You Spin Me Round (Like a Record)",
+    "release_year": 1984,
+    "de_peak": 2,
+    "uk_peak": 1,
+    "us_peak": 11,
+    "youtube_url": "https://www.youtube.com/results?search_query=Dead%20or%20Alive%20You%20Spin%20Me%20Round%20(Like%20a%20Record)",
+    "background": "„You Spin Me Round (Like a Record)“ ist ein Song der englischen Popband Dead or Alive, der am 5. November 1984 als Lead-Single ihres zweiten Studioalbums „Youthquake“ veröffentlicht wurde. Das dazugehörige Musikvideo entstand unter der Regie von Vaughan Arnell und Anthea Benton.",
+    "fact_1": "Das Lied war der erste Nummer-eins-Hit des Produzenten-Trios Stock Aitken Waterman in Großbritannien.",
+    "fact_2": "In einer Umfrage des Fernsehsenders ITV im Jahr 2015 wählte das britische Publikum den Titel auf Platz 17 der beliebtesten 1980er-Jahre-Nummer-eins-Hits des Landes.",
+    "source_url": "https://en.wikipedia.org/wiki/You_Spin_Me_Round_(Like_a_Record)"
+  },
+  {
     "date": "2026-12-18",
     "artist": "OutKast",
     "title": "Ms. Jackson",
@@ -418,19 +432,5 @@
     "fact_1": "Der Song wurde ursprünglich für Pink geschrieben, die ihn jedoch ablehnte; danach lehnte auch Hilary Duff ab, da sie die hohen Töne nicht erreichen konnte.",
     "fact_2": "Kelly Clarkson veranlasste das Hinzufügen von schwereren Gitarren und härteren Drums, da das ursprüngliche Demo ihrer Meinung nach zu sehr nach reiner Popmusik klang.",
     "source_url": "https://en.wikipedia.org/wiki/Since_U_Been_Gone"
-  },
-  {
-    "date": "2026-11-17",
-    "artist": "Backstreet Boys",
-    "title": "I Want It That Way",
-    "release_year": 1999,
-    "de_peak": 1,
-    "uk_peak": 1,
-    "us_peak": 6,
-    "youtube_url": "https://www.youtube.com/results?search_query=Backstreet%20Boys%20I%20Want%20It%20That%20Way",
-    "background": "\"I Want It That Way\" ist ein Song der US-amerikanischen Boyband Backstreet Boys, der am 12. April 1999 als erste Single ihres dritten Studioalbums „Millennium“ veröffentlicht wurde. Die von Max Martin und Andreas Carlsson geschriebene Pop-Ballade handelt von einer romantischen Beziehung, die durch emotionale oder körperliche Distanz belastet ist. Das Stück gilt als das Markenzeichen der Band und wurde von vielen Kritikern für seine Eingängigkeit gelobt.",
-    "fact_1": "Das Musikvideo unter der Regie von Wayne Isham wurde vielfach parodiert, unter anderem von Blink-182 in deren Video zu „All the Small Things“.",
-    "fact_2": "Im Jahr 2021 wurde es das erste Musikvideo der Backstreet Boys, das eine Milliarde Aufrufe auf YouTube erreichte.",
-    "source_url": "https://en.wikipedia.org/wiki/I_Want_It_That_Way"
   }
 ]
