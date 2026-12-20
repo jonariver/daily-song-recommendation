@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-20",
+    "artist": "Snow Patrol",
+    "title": "Chasing Cars",
+    "release_year": 2006,
+    "de_peak": 8,
+    "uk_peak": 6,
+    "us_peak": 5,
+    "youtube_url": "https://www.youtube.com/results?search_query=Snow%20Patrol%20Chasing%20Cars",
+    "background": "„Chasing Cars“ ist ein Song der nordirischen Alternative-Rock-Band Snow Patrol, der 2006 als zweite Single aus ihrem vierten Album „Eyes Open“ veröffentlicht wurde. In den USA gewann das Lied stark an Popularität, nachdem es im Finale der zweiten Staffel der Arztserie „Grey's Anatomy“ zu hören war. Es ist bis heute die meistverkaufte Single der Band.",
+    "fact_1": "Es war der letzte Song, der im Jahr 2006 live in der BBC-Sendung „Top of the Pops“ aufgeführt wurde.",
+    "fact_2": "Laut einer Veröffentlichung aus dem Jahr 2019 ist es der meistgespielte Song des 21. Jahrhunderts im britischen Radio.",
+    "source_url": "https://en.wikipedia.org/wiki/Chasing_Cars"
+  },
+  {
     "date": "2026-12-19",
     "artist": "Dead or Alive",
     "title": "You Spin Me Round (Like a Record)",
@@ -418,19 +432,5 @@
     "fact_1": "Die BBC verhängte ein Radio-Sendeverbot für das Lied, da die Songtexte als eindeutig sexuell wahrgenommen wurden.",
     "fact_2": "Zusätzlich befeuert wurde das Phänomen um die Single durch verschiedene 12-Zoll-Versionen und den Hype um „Frankie Say Relax“-T-Shirts.",
     "source_url": "https://en.wikipedia.org/wiki/Relax_(song)"
-  },
-  {
-    "date": "2026-11-18",
-    "artist": "Kelly Clarkson",
-    "title": "Since U Been Gone",
-    "release_year": 2004,
-    "de_peak": 6,
-    "uk_peak": 5,
-    "us_peak": 2,
-    "youtube_url": "https://www.youtube.com/results?search_query=Kelly%20Clarkson%20Since%20U%20Been%20Gone",
-    "background": "Der Song „Since U Been Gone“ der US-amerikanischen Sängerin Kelly Clarkson erschien 2004 als Lead-Single ihres zweiten Studioalbums „Breakaway“. In dem Lied geht es um eine Frau, die nach dem Ende einer problematischen Beziehung ein Gefühl der Erleichterung empfindet.",
-    "fact_1": "Der Song wurde ursprünglich für Pink geschrieben, die ihn jedoch ablehnte; danach lehnte auch Hilary Duff ab, da sie die hohen Töne nicht erreichen konnte.",
-    "fact_2": "Kelly Clarkson veranlasste das Hinzufügen von schwereren Gitarren und härteren Drums, da das ursprüngliche Demo ihrer Meinung nach zu sehr nach reiner Popmusik klang.",
-    "source_url": "https://en.wikipedia.org/wiki/Since_U_Been_Gone"
   }
 ]
