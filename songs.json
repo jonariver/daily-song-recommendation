@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-21",
+    "artist": "Roxette",
+    "title": "The Look",
+    "release_year": 1989,
+    "de_peak": 1,
+    "uk_peak": 7,
+    "us_peak": 1,
+    "youtube_url": "https://www.youtube.com/results?search_query=Roxette%20The%20Look",
+    "background": "„The Look“ stammt vom schwedischen Pop-Duo Roxette und erschien Anfang 1989. Das Lied wurde als vierte Single aus ihrem zweiten Studioalbum „Look Sharp!“ veröffentlicht und entwickelte sich zu einem internationalen Hit. Es zählt zu den erfolgreichsten Singles des Jahres 1989.",
+    "fact_1": "Von Musikkritikern erhielt der Song größtenteils positive Bewertungen.",
+    "fact_2": "Es war die erste von insgesamt vier Nummer-eins-Singles des Duos in den Billboard Hot 100.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Look"
+  },
+  {
     "date": "2026-12-20",
     "artist": "Snow Patrol",
     "title": "Chasing Cars",
@@ -418,19 +432,5 @@
     "fact_1": "Im Jahr 1986 gewann das Stück den Brit Award für die beste Single und wurde im selben Jahr von der Band als Charity-Single für die Kampagne \"Sport Aid\" neu aufgenommen.",
     "fact_2": "Der Song wurde vielfach gecovert, unter anderem von der neuseeländischen Sängerin Lorde für den Soundtrack der Filmadaption von \"The Hunger Games: Catching Fire\" (2013).",
     "source_url": "https://en.wikipedia.org/wiki/Everybody_Wants_to_Rule_the_World"
-  },
-  {
-    "date": "2026-11-19",
-    "artist": "Frankie Goes to Hollywood",
-    "title": "Relax",
-    "release_year": 1983,
-    "de_peak": 1,
-    "uk_peak": 1,
-    "us_peak": 10,
-    "youtube_url": "https://www.youtube.com/results?search_query=Frankie%20Goes%20to%20Hollywood%20Relax",
-    "background": "\"Relax\" ist die von Trevor Horn produzierte Debütsingle der britischen Band Frankie Goes to Hollywood, die 1983 bei ZTT Records erschien. Die Aufnahme entwickelte sich zu einer der kontroversesten und kommerziell erfolgreichsten Platten der 1980er-Jahre. Sie gilt bis heute als die meistverkaufte Debütsingle aller Zeiten im Vereinigten Königreich.",
-    "fact_1": "Die BBC verhängte ein Radio-Sendeverbot für das Lied, da die Songtexte als eindeutig sexuell wahrgenommen wurden.",
-    "fact_2": "Zusätzlich befeuert wurde das Phänomen um die Single durch verschiedene 12-Zoll-Versionen und den Hype um „Frankie Say Relax“-T-Shirts.",
-    "source_url": "https://en.wikipedia.org/wiki/Relax_(song)"
   }
 ]
