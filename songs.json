@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-23",
+    "artist": "David Bowie",
+    "title": "Let's Dance",
+    "release_year": 1983,
+    "de_peak": 2,
+    "uk_peak": 1,
+    "us_peak": 1,
+    "youtube_url": "https://www.youtube.com/results?search_query=David%20Bowie%20Let's%20Dance",
+    "background": "\"Let's Dance\" ist ein Song des englischen Singer-Songwriters David Bowie, der Ende 1982 aufgenommen und 1983 als Titelsong des gleichnamigen Albums veröffentlicht wurde. Zusammen mit dem Produzenten Nile Rodgers verwandelte Bowie das Stück in den New Yorker Power Station Studios von einem ursprünglichen Folk-Rock-Song in eine erfolgreiche Dance-Nummer. Der Titel entwickelte sich zur meistverkauften Single in Bowies Karriere.",
+    "fact_1": "Bowie engagierte für den Song den damals noch unbekannten texanischen Gitarristen Stevie Ray Vaughan, der dem Stück eine Blues-Note verlieh.",
+    "fact_2": "Die ansteigenden Gesangs-Intros des Liedes wurden von der Beatles-Version des Songs „Twist and Shout“ inspiriert.",
+    "source_url": "https://en.wikipedia.org/wiki/Let%27s_Dance_(David_Bowie_song)"
+  },
+  {
     "date": "2026-12-21",
     "artist": "Roxette",
     "title": "The Look",
@@ -418,19 +432,5 @@
     "fact_1": "Mit über 12,5 Millionen verkauften Exemplaren war das Lied die weltweit meistverkaufte digitale Single des Jahres 2011.",
     "fact_2": "Der Song diente als Inspiration für Meghan Trainors Debütsingle „All About That Bass“ aus dem Jahr 2014.",
     "source_url": "https://en.wikipedia.org/wiki/Just_the_Way_You_Are_(Bruno_Mars_song)"
-  },
-  {
-    "date": "2026-11-20",
-    "artist": "Tears for Fears",
-    "title": "Everybody Wants to Rule the World",
-    "release_year": 1985,
-    "de_peak": 11,
-    "uk_peak": 2,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Tears%20for%20Fears%20Everybody%20Wants%20to%20Rule%20the%20World",
-    "background": "\"Everybody Wants to Rule the World\" ist ein Song der englischen Pop-Rock-Band Tears for Fears aus ihrem zweiten Studioalbum \"Songs from the Big Chair\" (1985). Der philosophische New-Wave- und Synth-Pop-Song behandelt das menschliche Verlangen nach Kontrolle und Macht sowie Themen der Korruption.",
-    "fact_1": "Im Jahr 1986 gewann das Stück den Brit Award für die beste Single und wurde im selben Jahr von der Band als Charity-Single für die Kampagne \"Sport Aid\" neu aufgenommen.",
-    "fact_2": "Der Song wurde vielfach gecovert, unter anderem von der neuseeländischen Sängerin Lorde für den Soundtrack der Filmadaption von \"The Hunger Games: Catching Fire\" (2013).",
-    "source_url": "https://en.wikipedia.org/wiki/Everybody_Wants_to_Rule_the_World"
   }
 ]
