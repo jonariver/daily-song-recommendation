@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-24",
+    "artist": "Blink-182",
+    "title": "All the Small Things",
+    "release_year": 1999,
+    "de_peak": 11,
+    "uk_peak": 2,
+    "us_peak": 6,
+    "youtube_url": "https://www.youtube.com/results?search_query=Blink-182%20All%20the%20Small%20Things",
+    "background": "\"All the Small Things\" ist ein Song der US-amerikanischen Rockband Blink-182, der im September 1999 als zweite Single ihres dritten Studioalbums „Enema of the State“ erschien. Das Stück wurde vom Gitarristen Tom DeLonge als Liebeserklärung an seine Freundin geschrieben und von Jerry Finn produziert. DeLonge konzipierte das Werk bewusst als einfache, radiotaugliche Pop-Punk-Nummer.",
+    "fact_1": "Bei der einfachen und melodischen Struktur des Songs ließ sich Tom DeLonge vom Minimalismus der Ramones inspirieren.",
+    "fact_2": "Das dazugehörige Musikvideo unter der Regie von Marcos Siega parodiert die visuellen Stilmittel und Choreografien bekannter Boybands wie den Backstreet Boys und NSYNC.",
+    "source_url": "https://en.wikipedia.org/wiki/All_the_Small_Things"
+  },
+  {
     "date": "2026-12-23",
     "artist": "David Bowie",
     "title": "Let's Dance",
@@ -418,19 +432,5 @@
     "fact_1": "In den ersten 32 Jahren der Billboard Hot 100 Rock-Ära gehört das Lied zu den nur sechs Songs, die von zwei unterschiedlichen Interpreten – den Supremes und Kim Wilde – auf Platz eins gebracht wurden.",
     "fact_2": "Neben Kim Wilde wurde der Titel von zahlreichen weiteren Künstlern interpretiert, darunter die Rockband Vanilla Fudge, Wilson Pickett und die Country-Sängerin Reba McEntire.",
     "source_url": "https://en.wikipedia.org/wiki/You_Keep_Me_Hangin%27_On"
-  },
-  {
-    "date": "2026-11-21",
-    "artist": "Bruno Mars",
-    "title": "Just the Way You Are",
-    "release_year": 2010,
-    "de_peak": 2,
-    "uk_peak": 1,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Bruno%20Mars%20Just%20the%20Way%20You%20Are",
-    "background": "„Just the Way You Are“ ist die Debüt-Solosingle des US-amerikanischen Singer-Songwriters Bruno Mars und erschien 2010 als Lead-Single seines Debütalbums „Doo-Wops & Hooligans“. Der Song wurde vom Produzenten-Trio The Smeezingtons zusammen mit Needlz geschrieben sowie produziert und thematisiert die Schönheit einer Frau. Bei den 53. Grammy Awards gewann das Stück die Auszeichnung für die beste männliche Pop-Gesangsdarbietung.",
-    "fact_1": "Mit über 12,5 Millionen verkauften Exemplaren war das Lied die weltweit meistverkaufte digitale Single des Jahres 2011.",
-    "fact_2": "Der Song diente als Inspiration für Meghan Trainors Debütsingle „All About That Bass“ aus dem Jahr 2014.",
-    "source_url": "https://en.wikipedia.org/wiki/Just_the_Way_You_Are_(Bruno_Mars_song)"
   }
 ]
