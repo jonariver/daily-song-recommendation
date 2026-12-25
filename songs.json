@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-25",
+    "artist": "Taylor Swift",
+    "title": "Shake It Off",
+    "release_year": 2014,
+    "de_peak": 5,
+    "uk_peak": 2,
+    "us_peak": 1,
+    "youtube_url": "https://www.youtube.com/results?search_query=Taylor%20Swift%20Shake%20It%20Off",
+    "background": "„Shake It Off“ ist die am 18. August 2014 erschienene Lead-Single von Taylor Swifts fünftem Studioalbum „1989“. Die Sängerin verfasste den Text selbst und thematisiert darin ihre Gleichgültigkeit gegenüber negativen Kommentaren von Kritikern sowie der Medienberichterstattung. Der Uptempo-Dance-Pop-Song markierte den Wechsel von ihrem bisherigen Country-Image hin zur Popmusik.",
+    "fact_1": "Musikalisch zeichnet sich das Stück durch einen wiederkehrenden Drum-Beat, eine auf einem Mellotron basierende Saxophon-Linie und eine von Händeklatschen geprägte Bridge aus.",
+    "fact_2": "Im Musikvideo unter der Regie von Mark Romanek stellt sich Taylor Swift als ungeschickte Person dar, die sich vergeblich an verschiedenen Tanzstilen versucht.",
+    "source_url": "https://en.wikipedia.org/wiki/Shake_It_Off"
+  },
+  {
     "date": "2026-12-24",
     "artist": "Blink-182",
     "title": "All the Small Things",
@@ -418,19 +432,5 @@
     "fact_1": "Der Titel wurde bei den 29. Grammy Awards in der Kategorie „Best Pop Performance by a Duo or Group with Vocals“ nominiert.",
     "fact_2": "In Großbritannien wurde der Song bereits ein Jahr vor seinem großen Erfolg veröffentlicht und gelangte damals zunächst nur auf Platz 51.",
     "source_url": "https://en.wikipedia.org/wiki/Holding_Back_the_Years"
-  },
-  {
-    "date": "2026-11-22",
-    "artist": "Kim Wilde",
-    "title": "You Keep Me Hangin' On",
-    "release_year": 1986,
-    "de_peak": 2,
-    "uk_peak": 2,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Kim%20Wilde%20You%20Keep%20Me%20Hangin'%20On",
-    "background": "Der von Holland–Dozier–Holland geschriebene und komponierte Song „You Keep Me Hangin' On“ wurde 1966 erstmals von der US-amerikanischen Motown-Gruppe The Supremes aufgenommen. Im Jahr 1986 veröffentlichte die englische Sängerin Kim Wilde eine eigene Coverversion des Stücks.",
-    "fact_1": "In den ersten 32 Jahren der Billboard Hot 100 Rock-Ära gehört das Lied zu den nur sechs Songs, die von zwei unterschiedlichen Interpreten – den Supremes und Kim Wilde – auf Platz eins gebracht wurden.",
-    "fact_2": "Neben Kim Wilde wurde der Titel von zahlreichen weiteren Künstlern interpretiert, darunter die Rockband Vanilla Fudge, Wilson Pickett und die Country-Sängerin Reba McEntire.",
-    "source_url": "https://en.wikipedia.org/wiki/You_Keep_Me_Hangin%27_On"
   }
 ]
