@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-26",
+    "artist": "Crowded House",
+    "title": "Don't Dream It's Over",
+    "release_year": 1986,
+    "de_peak": 13,
+    "uk_peak": 27,
+    "us_peak": 2,
+    "youtube_url": "https://www.youtube.com/results?search_query=Crowded%20House%20Don't%20Dream%20It's%20Over",
+    "background": "„Don't Dream It's Over“ ist ein Song der australisch-neuseeländischen Rockband Crowded House, der von Frontmann Neil Finn geschrieben und komponiert wurde. Das Stück wurde am 20. Oktober 1986 als vierte Single ihres selbstbetitelten Debütalbums veröffentlicht. Es entwickelte sich zum größten internationalen Hit und zum Markenzeichen der Band.",
+    "fact_1": "Die Australasian Performing Right Association (APRA) wählte das Lied im Mai 2001 auf Platz zwei der besten neuseeländischen sowie auf Platz sieben der besten australischen Songs aller Zeiten.",
+    "fact_2": "Neben Coverversionen von Künstlern wie Paul Young existieren auch sprachliche Adaptionen, darunter eine Māori-Version von Stan Walker namens „Moemoeā“ und eine italienische Fassung von Antonello Venditti namens „Alta marea“.",
+    "source_url": "https://en.wikipedia.org/wiki/Don%27t_Dream_It%27s_Over"
+  },
+  {
     "date": "2026-12-25",
     "artist": "Taylor Swift",
     "title": "Shake It Off",
@@ -418,19 +432,5 @@
     "fact_1": "Für den Dreh des Musikvideos in Budapest gab es einen offenen Casting-Aufruf, der eine beispiellose Anzahl von 38.000 Bewerbern anlockte.",
     "fact_2": "Das Musikvideo zu „Firework“ wurde bei den MTV Video Music Awards 2011 mit dem Hauptpreis als „Video of the Year“ ausgezeichnet.",
     "source_url": "https://en.wikipedia.org/wiki/Firework_(song)"
-  },
-  {
-    "date": "2026-11-23",
-    "artist": "Simply Red",
-    "title": "Holding Back the Years",
-    "release_year": 1985,
-    "de_peak": 11,
-    "uk_peak": 2,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Simply%20Red%20Holding%20Back%20the%20Years",
-    "background": "„Holding Back the Years“ ist eine Ballade der englischen Soul- und Pop-Band Simply Red. Der Song erschien als dritte Single aus ihrem Debütstudioalbum „Picture Book“ aus dem Jahr 1985.",
-    "fact_1": "Der Titel wurde bei den 29. Grammy Awards in der Kategorie „Best Pop Performance by a Duo or Group with Vocals“ nominiert.",
-    "fact_2": "In Großbritannien wurde der Song bereits ein Jahr vor seinem großen Erfolg veröffentlicht und gelangte damals zunächst nur auf Platz 51.",
-    "source_url": "https://en.wikipedia.org/wiki/Holding_Back_the_Years"
   }
 ]
