@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-27",
+    "artist": "The Bangles",
+    "title": "Manic Monday",
+    "release_year": 1986,
+    "de_peak": 2,
+    "uk_peak": 2,
+    "us_peak": 2,
+    "youtube_url": "https://www.youtube.com/results?search_query=The%20Bangles%20Manic%20Monday",
+    "background": "\"Manic Monday\" ist ein Song der US-amerikanischen Pop-Rock-Band The Bangles, der Ende 1985 als erste Single aus ihrem zweiten Studioalbum \"Different Light\" veröffentlicht wurde. Textlich beschreibt das Lied eine Frau, die am Montag zur Arbeit muss und sich wünscht, es wäre noch Sonntag, um sich weiter zu entspannen.",
+    "fact_1": "Der Song wurde von Prince unter dem Pseudonym „Christopher“ geschrieben und war ursprünglich 1984 für die Gruppe Apollonia 6 vorgesehen.",
+    "fact_2": "In den USA erreichte die Single Platz zwei der Charts und wurde dort ausgerechnet von Princes eigenem Hit „Kiss“ vom Spitzenplatz ferngehalten.",
+    "source_url": "https://en.wikipedia.org/wiki/Manic_Monday"
+  },
+  {
     "date": "2026-12-26",
     "artist": "Crowded House",
     "title": "Don't Dream It's Over",
@@ -418,19 +432,5 @@
     "fact_1": "Der Titel hielt sich insgesamt vier Wochen lang an der Spitze der US-Charts.",
     "fact_2": "Keiner der anderen fünf Nummer-eins-Hits von Hall & Oates konnte sich so lange auf dem ersten Platz halten.",
     "source_url": "https://en.wikipedia.org/wiki/Maneater_(Hall_%26_Oates_song)"
-  },
-  {
-    "date": "2026-11-24",
-    "artist": "Katy Perry",
-    "title": "Firework",
-    "release_year": 2010,
-    "de_peak": 4,
-    "uk_peak": 3,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Katy%20Perry%20Firework",
-    "background": "„Firework“ ist ein Dance-Pop-Song der US-amerikanischen Sängerin Katy Perry aus ihrem dritten Studioalbum „Teenage Dream“ (2010). Das Stück gilt als inspirierende Hymne zur Selbstermächtigung und war Perrys persönlicher Lieblings-Track auf dem Album. Es wurde am 26. Oktober 2010 von Capitol Records als dritte Single ausgekoppelt.",
-    "fact_1": "Für den Dreh des Musikvideos in Budapest gab es einen offenen Casting-Aufruf, der eine beispiellose Anzahl von 38.000 Bewerbern anlockte.",
-    "fact_2": "Das Musikvideo zu „Firework“ wurde bei den MTV Video Music Awards 2011 mit dem Hauptpreis als „Video of the Year“ ausgezeichnet.",
-    "source_url": "https://en.wikipedia.org/wiki/Firework_(song)"
   }
 ]
