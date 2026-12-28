@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-28",
+    "artist": "Huey Lewis and the News",
+    "title": "The Power of Love",
+    "release_year": 1985,
+    "de_peak": 16,
+    "uk_peak": 9,
+    "us_peak": 1,
+    "youtube_url": "https://www.youtube.com/results?search_query=Huey%20Lewis%20and%20the%20News%20The%20Power%20of%20Love",
+    "background": "„The Power of Love“ von Huey Lewis and the News wurde 1985 für den Soundtrack des Spielfilms „Zurück in die Zukunft“ (Back to the Future) geschrieben. Neben der Single-Veröffentlichung erschien der Titel auch als Bonustrack auf internationalen Versionen ihres vierten Studioalbums „Fore!“.",
+    "fact_1": "Der Song ist zusammen mit dem Stück „Back in Time“ auf dem Soundtrack des Films enthalten.",
+    "fact_2": "In Großbritannien wurde das Lied als Doppel-A-Seite gemeinsam mit „Do You Believe in Love“ herausgebracht.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Power_of_Love_(Huey_Lewis_and_the_News_song)"
+  },
+  {
     "date": "2026-12-27",
     "artist": "The Bangles",
     "title": "Manic Monday",
@@ -418,19 +432,5 @@
     "fact_1": "Im Musikvideo zum Song wirkt neben Nate Ruess auch Pinks Ehemann Carey Hart mit, ein ehemaliger Motocross-Fahrer.",
     "fact_2": "Bei den Grammy Awards 2014 führten Pink und Nate Ruess das Lied gemeinsam auf, direkt im Anschluss an eine von Trapez-Akrobatik begleitete Darbietung des Songs „Try“.",
     "source_url": "https://en.wikipedia.org/wiki/Just_Give_Me_a_Reason"
-  },
-  {
-    "date": "2026-11-25",
-    "artist": "Daryl Hall & John Oates",
-    "title": "Maneater",
-    "release_year": 1982,
-    "de_peak": 15,
-    "uk_peak": 6,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Daryl%20Hall%20%26%20John%20Oates%20Maneater",
-    "background": "Der Song „Maneater“ des US-amerikanischen Duos Hall & Oates erschien 1982 auf ihrem elften Studioalbum „H2O“. Am 18. Dezember 1982 stieg das Stück auf Platz eins der Billboard Hot 100-Charts.",
-    "fact_1": "Der Titel hielt sich insgesamt vier Wochen lang an der Spitze der US-Charts.",
-    "fact_2": "Keiner der anderen fünf Nummer-eins-Hits von Hall & Oates konnte sich so lange auf dem ersten Platz halten.",
-    "source_url": "https://en.wikipedia.org/wiki/Maneater_(Hall_%26_Oates_song)"
   }
 ]
