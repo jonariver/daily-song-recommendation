@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-30",
+    "artist": "Bonnie Tyler",
+    "title": "Holding Out for a Hero",
+    "release_year": 1984,
+    "de_peak": 19,
+    "uk_peak": 2,
+    "us_peak": 34,
+    "youtube_url": "https://www.youtube.com/results?search_query=Bonnie%20Tyler%20Holding%20Out%20for%20a%20Hero",
+    "background": "„Holding Out for a Hero“ ist ein Song der walisischen Sängerin Bonnie Tyler. Er wurde ursprünglich für den Soundtrack des Spielfilms „Footloose“ aus dem Jahr 1984 aufgenommen und später auf ihrem sechsten Studioalbum „Secret Dreams and Forbidden Fire“ (1986) veröffentlicht.",
+    "fact_1": "Der Song wurde von Jim Steinman produziert, der ihn gemeinsam mit Dean Pitchford schrieb.",
+    "fact_2": "Das Lied erschien 1984 als Beitrag zum Soundtrack des Films „Footloose“.",
+    "source_url": "https://en.wikipedia.org/wiki/Holding_Out_for_a_Hero"
+  },
+  {
     "date": "2026-12-28",
     "artist": "Huey Lewis and the News",
     "title": "The Power of Love",
@@ -418,19 +432,5 @@
     "fact_1": "Das Lied wurde von vielen verschiedenen Künstlern dutzendfach gecovert.",
     "fact_2": "Die Komposition war in zahlreichen Filmen, Fernsehshows und Werbespots zu hören.",
     "source_url": "https://en.wikipedia.org/wiki/Venus_(Shocking_Blue_song)"
-  },
-  {
-    "date": "2026-11-26",
-    "artist": "P!nk feat. Nate Ruess",
-    "title": "Just Give Me a Reason",
-    "release_year": 2013,
-    "de_peak": 1,
-    "uk_peak": 2,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=P!nk%20feat.%20Nate%20Ruess%20Just%20Give%20Me%20a%20Reason",
-    "background": "„Just Give Me a Reason“ ist eine Pop-Ballade der US-amerikanischen Sängerin Pink in Zusammenarbeit mit Nate Ruess, dem Sänger der Band Fun. Der von Pink, Ruess und dem Produzenten Jeff Bhasker geschriebene Song wurde als dritte Single aus Pinks sechstem Studioalbum „The Truth About Love“ (2012) veröffentlicht. Thema des Liedes ist der Wunsch, an einer Beziehung festzuhalten, selbst wenn diese zu zerbrechen scheint.",
-    "fact_1": "Im Musikvideo zum Song wirkt neben Nate Ruess auch Pinks Ehemann Carey Hart mit, ein ehemaliger Motocross-Fahrer.",
-    "fact_2": "Bei den Grammy Awards 2014 führten Pink und Nate Ruess das Lied gemeinsam auf, direkt im Anschluss an eine von Trapez-Akrobatik begleitete Darbietung des Songs „Try“.",
-    "source_url": "https://en.wikipedia.org/wiki/Just_Give_Me_a_Reason"
   }
 ]
