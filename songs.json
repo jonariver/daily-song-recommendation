@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-01",
+    "artist": "Van Halen",
+    "title": "Jump",
+    "release_year": 1984,
+    "de_peak": 4,
+    "uk_peak": 7,
+    "us_peak": 1,
+    "youtube_url": "https://www.youtube.com/results?search_query=Van%20Halen%20Jump",
+    "background": "„Jump“ ist ein Song der US-amerikanischen Rockband Van Halen und wurde im Dezember 1983 als erste Single ihres sechsten Studioalbums „1984“ veröffentlicht. Das Stück unterscheidet sich von früheren Titeln der Band dadurch, dass es maßgeblich von einem Keyboard-Riff getragen wird.",
+    "fact_1": "Sänger David Lee Roth widmete den Song dem Kampfkünstler Benny „The Jet“ Urquidez, bei dem er trainierte.",
+    "fact_2": "„Jump“ gehörte zu den wenigen von David Lee Roth aufgenommenen Titeln, die später auch von Sammy Hagar während seiner Zeit bei Van Halen live gesungen wurden.",
+    "source_url": "https://en.wikipedia.org/wiki/Jump_(Van_Halen_song)"
+  },
+  {
     "date": "2026-12-30",
     "artist": "Bonnie Tyler",
     "title": "Holding Out for a Hero",
@@ -418,19 +432,5 @@
     "fact_1": "Für das Lied wurden zwei verschiedene Musikvideos unter der Regie von Philippe Decouflé und Pedro Romhanyi produziert.",
     "fact_2": "Die US-amerikanische Country-Künstlerin Dolly Parton veröffentlichte 2008 eine neu interpretierte Country-Coverversion des Songs auf ihrem Album „Backwoods Barbie“.",
     "source_url": "https://en.wikipedia.org/wiki/She_Drives_Me_Crazy"
-  },
-  {
-    "date": "2026-11-27",
-    "artist": "Bananarama",
-    "title": "Venus",
-    "release_year": 1986,
-    "de_peak": 2,
-    "uk_peak": 8,
-    "us_peak": 1,
-    "youtube_url": "https://www.youtube.com/results?search_query=Bananarama%20Venus",
-    "background": "Der Song „Venus“ wurde ursprünglich von Robbie van Leeuwen geschrieben und 1969 von der niederländischen Rockband Shocking Blue veröffentlicht. Im Jahr 1986 nahm die englische Girlgroup Bananarama eine Coverversion des Titels für ihr drittes Studioalbum „True Confessions“ auf.",
-    "fact_1": "Das Lied wurde von vielen verschiedenen Künstlern dutzendfach gecovert.",
-    "fact_2": "Die Komposition war in zahlreichen Filmen, Fernsehshows und Werbespots zu hören.",
-    "source_url": "https://en.wikipedia.org/wiki/Venus_(Shocking_Blue_song)"
   }
 ]
